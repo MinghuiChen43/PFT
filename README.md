@@ -35,7 +35,7 @@ A comprehensive framework for **Personalized Fine-Tuning** in federated learning
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/PFT.git
+git clone https://github.com/MinghuiChen43/PFT.git
 cd PFT
 
 # Create virtual environment
@@ -311,7 +311,7 @@ If you use this framework in your research, please cite:
   title = {PFT: Personalized Fine-Tuning Framework},
   author = {PFT Team},
   year = {2024},
-  url = {https://github.com/your-org/PFT}
+  url = {https://github.com/MinghuiChen43/PFT}
 }
 ```
 
@@ -330,22 +330,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contributing
 
 We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## Support
-
-- **Documentation**: [Full documentation](https://your-docs-url.com)
-- **Issues**: [GitHub Issues](https://github.com/your-org/PFT/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-org/PFT/discussions)
-
-## Roadmap
-
-- [ ] Multi-GPU and distributed training support
-- [ ] More PEFT methods (Prefix-tuning, P-tuning)
-- [ ] Additional datasets and benchmarks
-- [ ] Web interface for experiment management
-- [ ] Model compression and quantization
-- [ ] Privacy-preserving techniques (Differential Privacy)
-
----
-
-**Made with ❤️ for federated learning research**
