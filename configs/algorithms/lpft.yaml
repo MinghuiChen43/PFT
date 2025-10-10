@@ -1,0 +1,6 @@
+# LPFT (Linear Probing Fine-Tuning) Configuration
+# Fine-tunes only the final classification layer
+
+recipes:
+  algorithms:
+    callback_list: ["lpft"]

@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+.virtualenv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data and Results
+data/
+results/
+checkpoints/
+logs/
+*.log
+
+# Experiment outputs
+outputs/
+.cometml-runs/
+*.json
+wandb/
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# FFCV
+*.beton
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Hydra
+multirun/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+.cache/
+
+# Slurm
+slurm-*.out

@@ -1,0 +1,44 @@
+# Default PFT Configuration
+# This is a minimal example configuration for Personalized Fine-Tuning
+
+defaults:
+  - datasets: cifar10
+  - models: resnet18
+  - _self_
+
+# Federated Learning Settings
+fed:
+  mode: "PFT"  # Options: GFL (General FL), PFT (Personalized Fine-Tuning), PFL (Personalized FL)
+  num_clients: 10
+  comm_rounds: 50
+  client_sampling_ratio: 1.0
+
+# Training Recipe
+recipes:
+  name: "fedavg_pft"
+  seed: 42
+  local_epochs: 5
+  personalized_tuning_epochs: 10
+  base_fed_algo: "fedavg"
+
+  loss_fn: "cross_entropy"
+  label_smoothing: 0.0
+
+  # Algorithm-specific settings
+  algorithms:
+    callback_list: []  # e.g., ["fedprox", "lpft"]
+
+  # Differential Privacy (optional)
+  dp:
+    enabled: false
+    epsilon: 1.0
+    delta: 1e-5
+
+# Monitoring and Logging
+monitors:
+  name: "default"
+  local_log_dir: "./results/logs"
+  model_saving_dir: "./results/checkpoints"
+  local_val_frequency: 1
+  checkpoint_frequency: 10
+  track_feat_diff: false

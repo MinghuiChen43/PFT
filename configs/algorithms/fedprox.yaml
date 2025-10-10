@@ -1,0 +1,8 @@
+# FedProx Algorithm Configuration
+# Adds a proximal term to the local objective to prevent client drift
+
+recipes:
+  algorithms:
+    callback_list: ["fedprox"]
+    fedprox:
+      mu: 0.01  # Proximal term coefficient

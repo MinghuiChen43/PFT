@@ -1,0 +1,19 @@
+# CIFAR-10 Dataset Configuration
+
+datasets:
+  name: "CIFAR10"
+  format: "numpy"  # Options: numpy, beton (FFCV), image
+  root: "./data"
+
+  # Data specifications
+  num_classes: 10
+  input_size: [32, 32]
+
+  # Normalization (dataset statistics)
+  specify_mean_std: true
+  mean: [0.4914, 0.4822, 0.4465]
+  std: [0.2470, 0.2435, 0.2616]
+
+  # DataLoader settings
+  batch_size: 64
+  num_workers: 4

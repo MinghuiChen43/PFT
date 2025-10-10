@@ -1,0 +1,27 @@
+# ResNet-18 Model Configuration
+
+models:
+  name: "resnet18"
+  pretrained: true
+  num_classes: 10
+  device: "cuda"
+  amp: false  # Automatic Mixed Precision
+
+  # Optimizer settings
+  optimizer:
+    name: "sgd"
+    lr: 0.01
+    momentum: 0.9
+    weight_decay: 5e-4
+
+  # Learning rate scheduler
+  lr_scheduler:
+    name: "cosine"
+    warmup_epochs: 5
+
+  # Optional: PEFT (Parameter-Efficient Fine-Tuning)
+  # peft:
+  #   name: "lora"  # Options: lora, adapter
+  #   lora:
+  #     rank: 8
+  #     alpha: 16
