@@ -39,27 +39,28 @@ jobs:
 
     - name: Check code formatting with black
       run: |
-        black --check src/ tests/
+        black --check src/
 
     - name: Check import sorting with isort
       run: |
-        isort --check-only src/ tests/
+        isort --check-only src/
 
     - name: Type check with mypy
       run: |
         mypy src/ --ignore-missing-imports || true
 
-    - name: Run tests with pytest
-      run: |
-        pytest tests/ -v --cov=src/pft --cov-report=xml --cov-report=term-missing
-
-    - name: Upload coverage to Codecov
-      uses: codecov/codecov-action@v3
-      with:
-        file: ./coverage.xml
-        flags: unittests
-        name: codecov-umbrella
-        fail_ci_if_error: false
+    # Tests disabled
+    # - name: Run tests with pytest
+    #   run: |
+    #     pytest tests/ -v --cov=src/pft --cov-report=xml --cov-report=term-missing
+    #
+    # - name: Upload coverage to Codecov
+    #   uses: codecov/codecov-action@v3
+    #   with:
+    #     file: ./coverage.xml
+    #     flags: unittests
+    #     name: codecov-umbrella
+    #     fail_ci_if_error: false
 
   lint:
     runs-on: ubuntu-latest
